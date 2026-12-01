@@ -1,5 +1,8 @@
 # NÓ — suporte local (rede interna, com ou sem internet)
 
+Uso pessoal e gratuito: este software é destinado ao uso pessoal, sem custo e
+sem mensalidade. Ele apenas facilita o uso do acesso remoto sem custo.
+
 Build do app: commit `660aba5b2` (branch `master`), versão `1.5.2` (build 69).
 Executável: `NO.exe`. Perfil em `%APPDATA%\NO` — não conflita com o RustDesk instalado.
 

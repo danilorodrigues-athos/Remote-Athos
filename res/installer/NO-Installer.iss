@@ -53,6 +53,10 @@ VersionInfoOriginalFileName=Instalar-NO.exe
 [Languages]
 Name: "brazilianportuguese"; MessagesFile: "compiler:Languages\BrazilianPortuguese.isl"
 
+[Messages]
+brazilianportuguese.WelcomeLabel1=Bem-vindo ao assistente de instalação do NÓ
+brazilianportuguese.WelcomeLabel2=Este software é de uso pessoal, sem custo e sem mensalidade. Ele apenas facilita o uso do acesso remoto sem custo.
+
 [Tasks]
 Name: "vpn_tailscale"; Description: "Instalar Tailscale (VPN para acesso remoto)"; Flags: unchecked
 Name: "vpn_radmin"; Description: "Instalar Radmin VPN (alternativa para acesso remoto)"; Flags: unchecked
